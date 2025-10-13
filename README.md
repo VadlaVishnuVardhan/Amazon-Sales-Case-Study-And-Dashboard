@@ -37,6 +37,4 @@ The dataset consist sales record for three cities of Myanmar which are Naypyitaw
 * Identifying cusstomer type contributing highest revenue?
 * Determining day of the week with highest customer rating for each branch?
   <p>And many more....</p>
-   
-### For more such intresting projects do check out my other repositeries....keep learning...keep growing...piece✌️
 
